@@ -79,7 +79,7 @@
               </div>
               <div class="contact-item">
                 <AtSign :size="18" class="contact-icon" />
-                <a href="https://www.instagram.com/royal_gift_gallery_2026" target="_blank" rel="noopener">@ROYAL_GIFT_GALLERY_2026</a>
+                <a href="https://www.instagram.com/royalgiftgallery2026" target="_blank" rel="noopener">@royalgiftgallery2026</a>
               </div>
             </div>
           </div>
