@@ -47,8 +47,8 @@
 
           <p class="cta-instagram">
             <span>Follow us:</span>
-            <a href="https://www.instagram.com/royal_gift_gallery_2026" target="_blank" rel="noopener">
-              @ROYAL_GIFT_GALLERY_2026
+            <a href="https://www.instagram.com/royalgiftgallery2026" target="_blank" rel="noopener">
+              @royalgiftgallery2026
             </a>
           </p>
         </div>

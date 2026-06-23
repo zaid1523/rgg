@@ -6,7 +6,7 @@
     </div>
 
     <div class="hero-overlay"></div>
-    <div class="hero-image-bg" :style="{ backgroundImage: `url('/images/gift-hamper.png')` }"></div>
+    <div class="hero-image-bg" :style="{ backgroundImage: `url('${basePath}images/gift-hamper.png')` }"></div>
 
     <div class="container hero-content">
       <div class="hero-text" ref="heroText">
@@ -85,6 +85,8 @@
 
 <script setup>
 import { Sparkles, Gift, MessageCircle, MapPin, Phone, Crown, Heart } from 'lucide-vue-next'
+
+const basePath = import.meta.env.BASE_URL
 
 function particleStyle(n) {
   const size = Math.random() * 4 + 2

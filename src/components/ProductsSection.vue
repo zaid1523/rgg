@@ -82,6 +82,7 @@ import { MessageCircle, ArrowRight } from 'lucide-vue-next'
 
 const activeCategory = ref('All')
 const categories = ['All', 'Birthday', 'Wedding', 'Corporate', 'Decorative', 'Hampers']
+const basePath = import.meta.env.BASE_URL
 
 const products = [
   {
@@ -89,7 +90,7 @@ const products = [
     name: 'Birthday Surprise Box',
     category: 'Birthday',
     desc: 'Colorful gift boxes with chocolates, balloons, and a personalized message card.',
-    image: '/images/birthday-gifts.png',
+    image: `${basePath}images/birthday-gifts.png`,
     price: '499',
     badge: 'Popular',
     badgeType: 'popular',
@@ -99,7 +100,7 @@ const products = [
     name: 'Wedding Elegance Set',
     category: 'Wedding',
     desc: 'Premium crystal vase, silver photo frame, and candle holder — a perfect wedding gift.',
-    image: '/images/wedding-gifts.png',
+    image: `${basePath}images/wedding-gifts.png`,
     price: '1,299',
     badge: 'Premium',
     badgeType: 'premium',
@@ -109,7 +110,7 @@ const products = [
     name: 'Corporate Executive Kit',
     category: 'Corporate',
     desc: 'Leather diary, executive pen set, and personalized mug in an elegant gift box.',
-    image: '/images/corporate-gifts.png',
+    image: `${basePath}images/corporate-gifts.png`,
     price: '899',
     badge: null,
     badgeType: '',
@@ -119,7 +120,7 @@ const products = [
     name: 'Home Decor Showcase',
     category: 'Decorative',
     desc: 'Ceramic vase, golden figurines, crystal showpiece, and vintage wall clock.',
-    image: '/images/decorative-items.png',
+    image: `${basePath}images/decorative-items.png`,
     price: '349',
     badge: 'New',
     badgeType: 'new',
@@ -129,7 +130,7 @@ const products = [
     name: 'Premium Gift Hamper',
     category: 'Hampers',
     desc: 'Luxury basket with gourmet chocolates, dry fruits, and fine delicacies.',
-    image: '/images/gift-hamper.png',
+    image: `${basePath}images/gift-hamper.png`,
     price: '1,599',
     badge: 'Best Seller',
     badgeType: 'popular',
@@ -139,7 +140,7 @@ const products = [
     name: 'Royal Gift Packaging',
     category: 'Birthday',
     desc: 'Our premium green & gold gift wrapping service with custom ribbons and bows.',
-    image: '/images/gift-packaging.png',
+    image: `${basePath}images/gift-packaging.png`,
     price: '199',
     badge: null,
     badgeType: '',

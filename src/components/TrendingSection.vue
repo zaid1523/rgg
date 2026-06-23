@@ -50,7 +50,7 @@
               Shop Trending
             </a>
             <a
-              href="https://www.instagram.com/royal_gift_gallery_2026"
+              href="https://www.instagram.com/royalgiftgallery2026"
               target="_blank"
               rel="noopener"
               class="btn btn-outline"
