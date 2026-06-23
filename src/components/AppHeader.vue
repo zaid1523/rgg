@@ -101,7 +101,7 @@ const navLinks = [
   { label: 'Products', route: '/products', icon: markRaw(Gift) },
   { label: 'Trending', href: '#trending', section: 'trending', icon: markRaw(TrendingUp) },
   { label: 'Reviews', href: '#reviews', section: 'reviews', icon: markRaw(Star) },
-  { label: 'Contact', href: '#contact', section: 'contact', icon: markRaw(MapPin) },
+  { label: 'Contact', route: '/contact', icon: markRaw(MapPin) },
 ]
 
 function handleScroll() {

@@ -9,6 +9,7 @@ const router = createRouter({
     { path: '/', component: () => import('./views/Home.vue') },
     { path: '/services', component: () => import('./views/Services.vue') },
     { path: '/products', component: () => import('./views/Products.vue') },
+    { path: '/contact', component: () => import('./views/Contact.vue') },
     { path: '/:pathMatch(.*)*', redirect: '/' }
   ],
   scrollBehavior(to, from, savedPosition) {
