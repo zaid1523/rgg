@@ -3,9 +3,7 @@
     <div class="container header-inner">
       <!-- Logo -->
       <router-link to="/" class="logo" aria-label="Royal Gift Gallery Home">
-        <div class="logo-crest">
-          <span class="logo-initials">RG</span>
-        </div>
+        <img :src="`${basePath}assets/rgg_shortlogo.png`" alt="Royal Gift Gallery" class="logo-image" />
         <div class="logo-text">
           <span class="logo-name">Royal</span>
           <span class="logo-tagline">Gift Gallery</span>
@@ -85,6 +83,8 @@
 import { ref, onMounted, onUnmounted, markRaw } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { Home, Gift, Package, TrendingUp, Star, MapPin, Phone } from 'lucide-vue-next'
+
+const basePath = import.meta.env.BASE_URL
 
 const route = useRoute()
 const router = useRouter()
@@ -178,33 +178,10 @@ onUnmounted(() => window.removeEventListener('scroll', handleScroll))
   text-decoration: none;
 }
 
-.logo-crest {
-  width: 44px;
+.logo-image {
   height: 44px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, var(--royal-gold), var(--royal-gold-dark));
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 2px 10px rgba(212, 168, 67, 0.3);
-  position: relative;
-}
-
-.logo-crest::before {
-  content: '';
-  position: absolute;
-  inset: -2px;
-  border-radius: 50%;
-  border: 2px solid var(--royal-gold-light);
-  opacity: 0.5;
-}
-
-.logo-initials {
-  font-family: var(--font-display);
-  font-size: 1rem;
-  font-weight: 800;
-  color: var(--royal-green-dark);
-  letter-spacing: -0.02em;
+  width: auto;
+  object-fit: contain;
 }
 
 .logo-text {
